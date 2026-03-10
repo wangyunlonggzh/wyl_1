@@ -2,16 +2,14 @@
 这是我的第一个github文件
 希望能坚持下去
 
-```mermaid
-sequenceDiagram
-    participant 用户
-    participant 前端
-    participant 后端
-    participant 数据库
-    
-    用户->>前端: 登录请求
-    前端->>后端: 验证用户信息
-    后端->>数据库: 查询用户数据
-    数据库-->>后端: 返回用户信息
-    后端-->>前端: 验证结果
-    前端-->>用户: 登录响应
+$$
+\int_{-\infty}^{\infty} e^{-x^2} dx = \sqrt{\pi}
+$$
+
+$$
+\sum_{n=1}^{\infty} \frac{1}{n^2} = \frac{\pi^2}{6}
+$$
+
+$$
+\lim_{x \to 0} \frac{\sin x}{x} = 1
+$$
